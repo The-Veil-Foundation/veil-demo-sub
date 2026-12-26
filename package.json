@@ -1,0 +1,21 @@
+{
+  "name": "veil-demo-sub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified demo subscription server for Veil mockups, screenshots, and QA across macOS, iOS, Android, and Desktop.",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch src/server.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  veil-demo-sub:
+    build: .
+    container_name: veil-demo-sub
+    ports:
+      - "${PORT:-8787}:8787"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8787
+      - PUBLIC_URL=${PUBLIC_URL:-}
+      - DEMO_HOST_OVERRIDE=${DEMO_HOST_OVERRIDE:-}
+      - DEMO_PORT_OVERRIDE=${DEMO_PORT_OVERRIDE:-}
+    volumes:
+      - ./presets:/app/presets:ro
+    restart: unless-stopped
