@@ -87,3 +87,7 @@ DEMO_HOST_OVERRIDE=203.0.113.10 DEMO_PORT_OVERRIDE=443 bun run start
 bun test
 bun run typecheck
 ```
+
+## License
+
+Copyright (c) 2026 Daniil Shashimov. Licensed under the **MIT License** — see [LICENSE](LICENSE).

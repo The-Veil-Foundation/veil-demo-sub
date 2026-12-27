@@ -1,6 +1,7 @@
 {
   "name": "veil-demo-sub",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "description": "Unified demo subscription server for Veil mockups, screenshots, and QA across macOS, iOS, Android, and Desktop.",
