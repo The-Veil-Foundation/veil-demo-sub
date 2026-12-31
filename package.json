@@ -1,6 +1,7 @@
 {
   "name": "veil-demo-sub",
   "version": "0.1.0",
+  "author": "The Veil Foundation",
   "license": "MIT",
   "private": true,
   "type": "module",
