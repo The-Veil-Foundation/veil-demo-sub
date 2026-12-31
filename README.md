@@ -90,4 +90,4 @@ bun run typecheck
 
 ## License
 
-Copyright (c) 2026 Daniil Shashimov. Licensed under the **MIT License** — see [LICENSE](LICENSE).
+Copyright (c) 2026 The Veil Foundation. Licensed under the **MIT License** — see [LICENSE](LICENSE).
